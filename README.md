@@ -5,7 +5,7 @@ A personal portfolio website showcasing my projects, technical skills, and exper
 
 ## Live Demo
 
-Coming soon — deployed portfolio link.
+(https://shusank.netlify.app/)
 
 ## About
 
