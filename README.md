@@ -1,70 +1,89 @@
-# Shusank Chaudhary — Portfolio
 
-A personal portfolio site built with React, TypeScript, Tailwind CSS and Vite.
+# Personal Portfolio — Shusank Chaudhary
 
-## Run it locally
+A personal portfolio website showcasing my projects, technical skills, and experience as a developer.
+
+## Live Demo
+
+Coming soon — deployed portfolio link.
+
+## About
+
+Hi, I'm Shusank Chaudhary, a BSc CSIT student and developer interested in building modern, responsive web applications.
+
+I enjoy working with frontend technologies and developing full-stack applications.
+
+## Tech Stack
+
+- React
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Vite
+
+## Featured Projects
+
+### 1. Expense Tracker
+A budgeting application for tracking daily expenses, managing categories, and viewing spending summaries.
+
+Technologies: React, Node.js, Express, MongoDB.
+
+### 2. Futsal Pro
+A futsal-related web application.
+
+[Live Demo](https://futsal-nepal.netlify.app/)
+
+### 3. Hair Salon Menu
+A website showcasing salon services, hairstyles, and menu information.
+
+[Live Demo](https://hairsalon-menu.netlify.app/)
+
+### 4. CleanRide Wash
+A website for a car wash service.
+
+[Live Demo](https://cleanridewash.netlify.app/)
+
+### 5. MediCare Hospital
+A healthcare website showcasing hospital information and services.
+
+## Run Locally
+
+Clone the repository:
 
 ```bash
-npm install
-npm run dev
+git clone https://github.com/Shusank-chaudhary/My-Portfolio.git
 ```
 
-Then open the local URL Vite prints (usually http://localhost:5173).
-
-## Build for production
+Navigate to the project:
 
 ```bash
-npm run build
-npm run preview
+cd My-Portfolio
 ```
 
-The production files are output to `dist/`, ready to deploy to Vercel,
-Netlify, GitHub Pages, or any static host.
+Install dependencies:
 
-## Features
-
-- **Light / dark mode** — toggle in the top-right of the nav. Preference is
-  saved to `localStorage` and respects the visitor's OS setting on first
-  visit. Implemented in `src/context/ThemeContext.tsx` using Tailwind's
-  `class` dark-mode strategy.
-- **Animation** — powered by [Framer Motion](https://www.framer.com/motion/):
-  a staggered entrance on the hero (including the MERN stack layers),
-  scroll-triggered reveals on Projects and Contact, and hover/tap
-  micro-interactions on buttons and cards.
-- **Auto-scrolling skills marquee** — the Skills section shows a
-  continuously scrolling, centered strip of skill chips (pure CSS
-  animation, pauses on hover). Edit the list in `src/data.ts`.
-
-## Where to edit things
-
-- `src/data.ts` — all your content lives here: projects, skills, and
-  contact links. Update the `contact` object with your real GitHub,
-  LinkedIn, and email.
-- `src/components/Hero.tsx` — the download-CV button points to
-  `/Shusank_Chaudhary_CV.pdf`. Drop your CV file into `public/` with that
-  exact name (or change the path).
-- `src/components/Projects.tsx` / `src/data.ts` — add a project by adding
-  another object to the `projects` array; add a screenshot by putting it
-  in `public/` and rendering an `<img>` if you want thumbnails.
-- `tailwind.config.js` — the color palette (charcoal base, amber accent,
-  sage secondary) and font families.
-
-## Structure
-
+```bash
+pnpm install
 ```
-src/
-  components/
-    Nav.tsx
-    ThemeToggle.tsx
-    Hero.tsx
-    Projects.tsx
-    Skills.tsx
-    Contact.tsx
-    Footer.tsx
-  context/
-    ThemeContext.tsx   # light/dark mode state + persistence
-  data.ts              # content: projects, skills, contact links
-  App.tsx
-  main.tsx
-  index.css
+
+Start the development server:
+
+```bash
+pnpm dev
 ```
+
+## Build
+
+```bash
+pnpm build
+```
+
+## Contact
+
+- GitHub: [Shusank-chaudhary](https://github.com/Shusank-chaudhary)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/shusank-chaudhary-b2a239331/)
+- Email: chaudharyshusank49@gmail.com
+
+---
+
+Made by Shusank Chaudhary
